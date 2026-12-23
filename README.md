@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36737471/README.md)
+
 <div align="center">
 
 <img src="header.svg" width="100%" alt="Hello World, I'm Eythor — Developer, Problem Solver, Tech Enthusiast"/>
@@ -10,7 +10,7 @@
 <table width="100%" border="0">
 <tr>
 <td width="16%" align="center" valign="middle">
-<img src="assets/intro-icon.svg" width="150" alt="Ícone de código roxo"/>
+<img src="intro-icon.svg" width="150" alt="Ícone de código roxo"/>
 </td>
 <td width="66%" valign="middle">
 
@@ -35,12 +35,12 @@ Tenho conhecimento em linguagens de programação e frameworks modernos, atuando
 <tr>
 <td width="64%" valign="middle">
 
-<img src="assets/cards.svg" width="100%" alt="Minhas estatísticas: 1.200+ commits, 30+ repositórios, 500+ stars e contribuições diárias"/>
+<img src="cards.svg" width="100%" alt="Minhas estatísticas: 1.200+ commits, 30+ repositórios, 500+ stars e contribuições diárias"/>
 
 </td>
 <td width="36%" valign="middle">
 
-<img src="assets/moon-cat.svg" width="100%" alt="Silhueta de gato sob uma lua roxa"/>
+<img src="moon-cat.svg" width="100%" alt="Silhueta de gato sob uma lua roxa"/>
 
 </td>
 </tr>
@@ -115,6 +115,6 @@ Tenho conhecimento em linguagens de programação e frameworks modernos, atuando
 
 <div align="center">
 
-<img src="assets/footer.svg" width="100%" alt="Foco, aprendizado, evolução"/>
+<img src="footer.svg" width="100%" alt="Foco, aprendizado, evolução"/>
 
 </div>
