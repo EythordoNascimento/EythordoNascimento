@@ -99,8 +99,9 @@ Tenho conhecimento em linguagens de programação e frameworks modernos, atuando
 
 <div align="center">
 
-<a href="mailto:nascimentoeythor@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-181225?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+
+<a href="mailto:nascimentoeythor@gmail.com" title="Enviar e-mail para Eythor">
+  <img src="https://img.shields.io/badge/GMAIL-181225?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail"/>
 </a>
 <a href="https://api.whatsapp.com/send?phone=5581996171798">
 <img src="https://img.shields.io/badge/WhatsApp-181225?style=for-the-badge&logo=whatsapp&logoColor=25D366" />
