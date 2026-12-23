@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" role="img" aria-labelledby="t d">
+<title id="t">Coding illustration</title><desc id="d">A glowing purple laptop displaying code, surrounded by neon lines and stars.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090914"/><stop offset=".55" stop-color="#160B2B"/><stop offset="1" stop-color="#30105B"/></linearGradient>
+ <linearGradient id="p" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7C3AED"/><stop offset=".5" stop-color="#D946EF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="760" height="300" rx="24" fill="url(#bg)"/>
+<g fill="none" stroke="#A855F7" opacity=".45"><path d="M0 220C120 90 180 290 310 140S520 35 760 170" stroke-width="2"/><path d="M0 240C120 110 180 310 310 160S520 55 760 190"/><path d="M0 260C120 130 180 330 310 180S520 75 760 210"/></g>
+<g fill="#E9D5FF"><path d="M100 55l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/><circle cx="645" cy="62" r="3"/><circle cx="570" cy="230" r="2"/><circle cx="210" cy="70" r="2"/></g>
+<g filter="url(#glow)">
+ <path d="M190 65Q190 54 203 54H552Q565 54 565 67V218H190Z" fill="#0B0A18" stroke="url(#p)" stroke-width="4"/>
+ <rect x="208" y="73" width="339" height="128" rx="8" fill="#100D20"/>
+ <g font-family="monospace" font-size="17" font-weight="600">
+  <text x="235" y="108" fill="#C084FC">&lt;developer&gt;</text>
+  <text x="253" y="137" fill="#E9D5FF">const <tspan fill="#F0ABFC">future</tspan> = "build";</text>
+  <text x="253" y="166" fill="#A78BFA">while (learning) {</text>
+  <text x="270" y="190" fill="#D8B4FE">create();</text>
+ </g>
+ <path d="M166 221H590L632 245Q639 253 622 256H135Q119 253 128 245Z" fill="#171027" stroke="#A855F7" stroke-width="3"/>
+ <path d="M320 226H440L430 238H330Z" fill="#38205D"/>
+</g>
+<text x="380" y="282" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="5" fill="#D8B4FE">CODE • CREATE • REPEAT</text>
+<rect x="1" y="1" width="758" height="298" rx="23" fill="none" stroke="#7C3AED" stroke-opacity=".7"/>
+</svg>
