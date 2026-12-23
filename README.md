@@ -49,34 +49,27 @@ Tenho conhecimento em linguagens de programação e frameworks modernos, atuando
 <br/>
 
 ---
-
-## 🛠️ Tecnologias & Metodologias que eu uso
-
-<div align="center">
-
-**Frontend**
+🛠️ Tecnologias & Metodologias que eu uso
+<div align="center">Frontend
 
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
 
-**Backend**
+Backend
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/Express.js-111111?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/> <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
 
-**Banco de Dados**
+Banco de Dados
 
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
 
-**Ferramentas & Arquitetura**
+Ferramentas & Arquitetura
 
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/> <img src="https://img.shields.io/badge/MVC-Architecture-475569?style=for-the-badge" alt="MVC Architecture"/>
 
-**Qualidade & Metodologias**
+Qualidade & Metodologias
 
 <img src="https://img.shields.io/badge/QA-Quality_Assurance-9333EA?style=for-the-badge" alt="Quality Assurance"/> <img src="https://img.shields.io/badge/Scrum-Agile-7C3AED?style=for-the-badge&logo=scrumalliance&logoColor=white" alt="Scrum"/> <img src="https://img.shields.io/badge/Kanban-Agile-0F766E?style=for-the-badge" alt="Kanban"/> <img src="https://img.shields.io/badge/Gherkin-BDD-166534?style=for-the-badge" alt="Gherkin"/> <img src="https://img.shields.io/badge/CI%2FCD-Automation-F97316?style=for-the-badge" alt="CI/CD"/> <img src="https://img.shields.io/badge/BDD-Behavior_Driven_Development-84CC16?style=for-the-badge" alt="Behavior Driven Development"/>
-
 </div>
-
-<br/>
 
 ---
 
