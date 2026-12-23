@@ -117,13 +117,6 @@ Tenho conhecimento em linguagens de programação e frameworks modernos, atuando
 <br/>
 
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=EythordoNascimento&bg_color=080A12&color=C084FC&line=A855F7&point=FFFFFF&area=true&hide_border=true&custom_title=Minha%20Atividade%20no%20GitHub" width="100%" alt="GitHub Activity Graph"/>
-
-</div>
-
-
 <br/>
 
 <div align="center">
