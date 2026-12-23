@@ -1,7 +1,7 @@
 [README.md](https://github.com/user-attachments/files/36737471/README.md)
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Hello World, I'm Eythor — Developer, Problem Solver, Tech Enthusiast"/>
+<img src="header.svg" width="100%" alt="Hello World, I'm Eythor — Developer, Problem Solver, Tech Enthusiast"/>
 
 </div>
 
