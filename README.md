@@ -3,68 +3,83 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080A12,40:4C1D95,100:A855F7&height=180&section=header&text=Hello%20World,%20I'm%20Eythor&fontSize=38&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=DEVELOPER%20%7C%20PROBLEM%20SOLVER%20%7C%20TECH%20ENTHUSIAST&descAlignY=60&descSize=13"/>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Estudante+de+ADS;Software+Developer;Frontend+%26+Backend+Development;Sempre+aprendendo+algo+novo!" alt="Typing SVG"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080A12,35:4C1D95,100:A855F7&height=190&section=header&text=Hello%20World,%20I'm%20Eythor&fontSize=36&fontColor=ffffff&fontAlignY=40&animation=twinkling&desc=DEVELOPER%20%20%7C%20%20PROBLEM%20SOLVER%20%20%7C%20%20TECH%20ENTHUSIAST&descAlignY=62&descSize=12"/>
 
 </div>
 
-<br>
+<!-- ================= INTRODUCTION ================= -->
 
-<!-- ================= ABOUT ME ================= -->
+<table width="100%" border="0">
+<tr>
+<td width="18%" align="center" valign="middle">
 
-<h2 align="center">👨‍💻 Sobre mim</h2>
+<img src="https://img.icons8.com/nolan/160/code.png" width="115"/>
 
-<div align="center">
+</td>
+<td width="62%" valign="middle">
 
-### Hello World, I'm Eythor! 🚀
+<h2>Hello World, I'm Eythor 🚀</h2>
 
-</div>
+Sou formado em Desenvolvimento de Sistemas (nível técnico) e atualmente curso Análise e Desenvolvimento de Sistemas (ADS) no nível superior.
 
-Sou formado em **Desenvolvimento de Sistemas (nível técnico)** e atualmente curso **Análise e Desenvolvimento de Sistemas (ADS)** no nível superior.
-
-Tenho conhecimento em linguagens de programação e frameworks modernos, atuando em projetos que envolvem tanto o desenvolvimento **Frontend quanto Backend**.
+Tenho conhecimento em linguagens de programação e frameworks modernos, atuando em projetos que envolvem tanto o desenvolvimento frontend quanto o backend.
 
 Busco diariamente aprimorar minhas habilidades, combinando prática e aprendizado teórico para construir aplicações eficientes, seguras e bem estruturadas.
 
-<br>
-
----
-
-<!-- ================= STATISTICS ================= -->
-
-<h2 align="center">📊 Minhas Estatísticas</h2>
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="50%">
-
-<img src="https://img.shields.io/badge/COMMITS-1200%2B-A855F7?style=for-the-badge&labelColor=080A12"/>
-
 </td>
-<td align="center" width="50%">
+<td width="20%" align="center" valign="middle">
 
-<img src="https://img.shields.io/badge/REPOSITÓRIOS-30%2B-7C3AED?style=for-the-badge&labelColor=080A12"/>
-
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-
-<img src="https://img.shields.io/badge/CONTRIBUIÇÕES-DIÁRIAS-9333EA?style=for-the-badge&labelColor=080A12"/>
-
-</td>
-<td align="center" width="50%">
-
-<img src="https://img.shields.io/badge/STARS-500%2B-C084FC?style=for-the-badge&labelColor=080A12"/>
+<i>Construindo soluções, aprendendo sempre.</i>
 
 </td>
 </tr>
 </table>
 
-</div>
+<br>
+
+<!-- ================= STATISTICS ================= -->
+
+<table width="100%" border="0">
+<tr>
+<td width="67%" valign="middle">
+
+<h2>📊 Minhas Estatísticas</h2>
+
+<table width="100%" border="0">
+<tr>
+<td align="center">
+
+<img src="https://img.shields.io/badge/1200%2B-A855F7?style=for-the-badge&label=COMMITS&labelColor=10101A"/>
+
+</td>
+<td align="center">
+
+<img src="https://img.shields.io/badge/30%2B-7C3AED?style=for-the-badge&label=REPOSITÓRIOS&labelColor=10101A"/>
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+<img src="https://img.shields.io/badge/DIÁRIAS-E879F9?style=for-the-badge&label=CONTRIBUIÇÕES&labelColor=10101A"/>
+
+</td>
+<td align="center">
+
+<img src="https://img.shields.io/badge/500%2B-C084FC?style=for-the-badge&label=STARS&labelColor=10101A"/>
+
+</td>
+</tr>
+</table>
+
+</td>
+<td width="33%" align="center" valign="middle">
+
+<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExaHg0cXByc3l3OHl4cWo1enRkeGdta28yOHNjdzEzNWVja292YnZmNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/wcgn5fVDjvR7pdvz4C/giphy.gif" width="100%"/>
+
+</td>
+</tr>
+</table>
 
 <br>
 
@@ -72,9 +87,9 @@ Busco diariamente aprimorar minhas habilidades, combinando prática e aprendizad
 
 <!-- ================= TECHNOLOGIES ================= -->
 
-<h2 align="center">🛠️ Tecnologias & Ferramentas</h2>
+<h2 align="center">🛠️ Tecnologias & Metodologias que eu uso</h2>
 
-<h3 align="center">💻 Frontend</h3>
+<h4 align="center">💻 Frontend</h4>
 
 <div align="center">
 
@@ -85,7 +100,7 @@ Busco diariamente aprimorar minhas habilidades, combinando prática e aprendizad
 
 </div>
 
-<h3 align="center">⚙️ Backend</h3>
+<h4 align="center">⚙️ Backend</h4>
 
 <div align="center">
 
@@ -97,7 +112,7 @@ Busco diariamente aprimorar minhas habilidades, combinando prática e aprendizad
 
 </div>
 
-<h3 align="center">🗄️ Banco de Dados</h3>
+<h4 align="center">🗄️ Banco de Dados</h4>
 
 <div align="center">
 
@@ -106,7 +121,7 @@ Busco diariamente aprimorar minhas habilidades, combinando prática e aprendizad
 
 </div>
 
-<h3 align="center">🔧 Ferramentas & Arquitetura</h3>
+<h4 align="center">🔧 Ferramentas & Arquitetura</h4>
 
 <div align="center">
 
@@ -117,12 +132,12 @@ Busco diariamente aprimorar minhas habilidades, combinando prática e aprendizad
 
 </div>
 
-<h3 align="center">🧪 Qualidade & Metodologias</h3>
+<h4 align="center">🧪 Qualidade & Metodologias</h4>
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/QA-Quality_Assurance-9333EA?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Scrum-Agile-7C3AED?style=for-the-badge&logo=scrumalliance&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scrum-Agile-7C3AED?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Kanban-Agile-0891B2?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Gherkin-BDD-166534?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/BDD-Behavior_Driven_Development-84CC16?style=for-the-badge"/>
@@ -133,15 +148,15 @@ Busco diariamente aprimorar minhas habilidades, combinando prática e aprendizad
 
 ---
 
-<!-- ================= PROGRAMMING ================= -->
+<!-- ================= FUTURE ================= -->
 
 <h2 align="center">🚀 Programando meu caminho para o futuro</h2>
 
 <div align="center">
 
-<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExaHg0cXByc3l3OHl4cWo1enRkeGdta28yOHNjdzEzNWVja292YnZmNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/wcgn5fVDjvR7pdvz4C/giphy.gif" width="350" alt="Coding animation"/>
+<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExaHg0cXByc3l3OHl4cWo1enRkeGdta28yOHNjdzEzNWVja292YnZmNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/wcgn5fVDjvR7pdvz4C/giphy.gif" width="220"/>
 
-<br><br>
+<br>
 
 **FOCO • APRENDIZADO • EVOLUÇÃO**
 
@@ -179,10 +194,22 @@ Busco diariamente aprimorar minhas habilidades, combinando prática e aprendizad
 
 ---
 
+<!-- ================= GITHUB ACTIVITY ================= -->
+
+<h3 align="center">📅 Minha Atividade no GitHub</h3>
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=EythorNascimento&bg_color=080A12&color=A855F7&line=9333EA&point=FFFFFF&area=true&hide_border=true&custom_title=GitHub%20Contribution%20Graph"/>
+
+</div>
+
+<br>
+
 <!-- ================= FOOTER ================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080A12,40:4C1D95,100:A855F7&height=130&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080A12,35:4C1D95,100:A855F7&height=130&section=footer"/>
 
 </div>
