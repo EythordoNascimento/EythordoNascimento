@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-label="Purple moonlit GitHub cat landscape">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#09091A"/><stop offset=".6" stop-color="#27104D"/><stop offset="1" stop-color="#080817"/></linearGradient><radialGradient id="moon"><stop stop-color="#F0ABFC"/><stop offset=".65" stop-color="#A855F7"/><stop offset="1" stop-color="#6D28D9"/></radialGradient><filter id="glow"><feGaussianBlur stdDeviation="12"/></filter></defs>
+<rect width="600" height="300" rx="24" fill="url(#bg)"/>
+<circle cx="365" cy="135" r="112" fill="#A855F7" opacity=".28" filter="url(#glow)"/>
+<circle cx="365" cy="135" r="94" fill="url(#moon)" opacity=".95"/>
+<g fill="none" stroke="#E9D5FF" opacity=".5"><circle cx="365" cy="135" r="104"/><path d="M40 50l5 12 12 5-12 5-5 12-5-12-12-5 12-5zM500 55l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/></g>
+<path d="M0 235L90 155l55 48 74-91 73 100 70-75 70 82 73-92 95 100v73H0Z" fill="#28104D"/>
+<path d="M0 260l110-76 80 66 95-87 80 87 85-68 70 67 80-60v111H0Z" fill="#160B30"/>
+<path d="M0 278l120-43 90 38 95-53 83 47 90-38 122 42v29H0Z" fill="#090914"/>
+<!-- stylized cat silhouette -->
+<g fill="#05050D" transform="translate(342 140)">
+<path d="M-45 80Q-62 42-42 5L-55-29-20-15Q0-25 20-15L55-29 42 5Q62 42 45 80Z"/>
+<path d="M-18 73Q-24 105-36 126L-22 130-5 92 5 92 22 130 36 126 18 73Z"/>
+<path d="M-30 55Q-67 75-82 103Q-88 117-74 116Q-55 91-28 88M30 55Q67 75 82 103Q88 117 74 116Q55 91 28 88" fill="none" stroke="#05050D" stroke-width="13" stroke-linecap="round"/>
+</g>
+<rect x="1" y="1" width="598" height="298" rx="23" fill="none" stroke="#7C3AED" stroke-opacity=".75" stroke-width="2"/>
+</svg>
